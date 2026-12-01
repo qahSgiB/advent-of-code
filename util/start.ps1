@@ -3,7 +3,7 @@ param (
     [string]$folder=".",
     [string]$langs="py,hs",
     [string]$year = "2025",
-    [string]$session="53616c7465645f5f3bead5ae267e20f5a07eeb858881e34371106a056918cf335d27461db88169cba4fb42f3da1067a98467c1ccec544f3949664c8949cd1f1b",
+    [string]$session="",
     [string]$templateDir="C:\Users\tomas\stuff\programming\aoc\util\"
 )
 

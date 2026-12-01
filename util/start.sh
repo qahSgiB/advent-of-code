@@ -65,7 +65,7 @@ eval set -- $args # [todo]
 help=0
 dir="."
 langs_str="py,hs"
-session="53616c7465645f5f5d95e9d63f5905bf7791c6dee75efbcc0d4754fdf54b890e6bcf6f9e4f443045007261be5c62e1dec8effb629c0e24b99569914b73d15190"
+session=""
 template_dir="/home/tomas/stuff/programming/aoc/util/templates"
 day=$(date "+%d")
 year="2022"
