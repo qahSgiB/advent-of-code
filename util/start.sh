@@ -16,8 +16,7 @@ options:
         (default: "py,hs")
     -s / --session
         aoc session id
-        (default: 53616c7465645f5f5d95e9d63f5905bf7791c6dee75efbcc0d4754fdf54b890e6bcf6f9e4f443045007261be5c62e1dec8effb629c0e24b99569914b73d15190)
-    -t / --template-dir
+            -t / --template-dir
         directory where are templates stored
         (default: /home/tomas/stuff/programming/aoc/util/templates)
 NANANA
