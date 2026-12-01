@@ -10,6 +10,9 @@ target
 .packages
 build/
 
+# C++
+main
+
 # Haskell
 # TODO
 
