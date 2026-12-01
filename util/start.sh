@@ -16,9 +16,9 @@ options:
         (default: "py,hs")
     -s / --session
         aoc session id
-            -t / --template-dir
+    -t / --template-dir
         directory where are templates stored
-        (default: /home/tomas/stuff/programming/aoc/util/templates)
+        (default: /home/tomas/stuff/programming/aoc/util/)
 NANANA
 }
 
@@ -36,7 +36,7 @@ aoc_create_dir() {
     lang="$2"
     input_file="$3"
 
-    lang_template_dir="$template_dir/$lang"
+    lang_template_dir="$template_dir/$lang/template"
     if [ ! -d "$lang_template_dir" ]; then
         echo "template directory '$lang_template_dir' does not exists"
         return 1;
@@ -65,9 +65,9 @@ help=0
 dir="."
 langs_str="py,hs"
 session=""
-template_dir="/home/tomas/stuff/programming/aoc/util/templates"
+template_dir="/home/tomas/stuff/programming/aoc/util/"
 day=$(date "+%d")
-year="2022"
+year="2026"
 
 
 ##  options parsing
