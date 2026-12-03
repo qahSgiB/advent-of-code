@@ -1,5 +1,6 @@
 #include <algorithm>
 #include <fstream>
+#include <iterator>
 #include <print>
 #include <ranges>
 #include <string>
@@ -10,18 +11,21 @@
 
 
 int main() {
-
     std::ifstream input_file("inp.txt");
-    std::ostringstream input_ss;
-    input_ss << input_file.rdbuf();
-    std::string input = input_ss.str();
+    auto input_file_r = std::ranges::subrange(std::istreambuf_iterator<char>(input_file), std::istreambuf_iterator<char>());
 
-    size_t size = std::ranges::find(input, '\n') - input.begin();
+    size_t size = 0;
+    std::vector<bool> forest;
 
-    std::vector<bool> forest = input
-        | std::views::filter([](char b) { return b != '\n'; })
-        | std::views::transform([](char b) { return b == '#'; })
-        | std::ranges::to<std::vector>();
+    for (auto [i, b] : input_file_r | std::views::enumerate) {
+        if (b == '\n') {
+            if (size == 0) {
+                size = i;
+            }
+        } else {
+            forest.push_back(b == '#');
+        }
+    }
 
     size_t count = 0;
 
