@@ -1,0 +1,3 @@
+[package]
+name = "aoc"
+edition = "2024"
